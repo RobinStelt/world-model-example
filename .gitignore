@@ -1,0 +1,4 @@
+daten.json
+modell.json
+__pycache__/
+*.pyc
