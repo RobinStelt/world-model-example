@@ -62,7 +62,7 @@ KARTE = [
     "#######",
 ]
 GROESSE = len(KARTE)
-PIXEL = GROESSE * GROESSE
+PIXEL = GROESSE * GROESSE  # Anzahl der Werte pro Bild; bei 7 × 7 also 49
 AKTIONEN = ["hoch", "runter", "links", "rechts"]
 VERSATZ = [(-1, 0), (1, 0), (0, -1), (0, 1)]
 
